@@ -1,0 +1,353 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 103,
+        "username": "wanderer_max",
+        "time" :"• 2h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user1.jpg"
+      },
+      "image": "/assets/post1.jpg",
+      "caption": "City lights never sleep \ud83c\udf06",
+      "likes": 480,
+      "comments": [
+        {
+          "user": "code_master",
+          "comment": "This is awesome \ud83d\udd25"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-07-23T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "time" :"• 1d •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user2.jpg"
+      },
+      "image": "/assets/post2.jpg",
+      "caption": "Beautiful sunset \ud83c\udf04 #Nature",
+      "likes": 168,
+      "comments": [
+        {
+          "user": "sky_dreamer",
+          "comment": "Pure vibes \u2728"
+        },
+        {
+          "user": "photo_buff",
+          "comment": "Love the colors!"
+        }
+      ],
+      "timestamp": "2025-07-23T04:00:00Z"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 105,
+        "username": "sunset_hunter",
+        "time" :"• 1h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user3.jpg"
+      },
+      "image": "/assets/post3.jpg",
+      "caption": "Coffee and code \u2615\ud83d\udcbb",
+      "likes": 276,
+      "comments": [
+        {
+          "user": "code_master",
+          "comment": "This is awesome \ud83d\udd25"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-07-23T16:00:00Z"
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": 104,
+        "username": "don-co",
+        "time" :"• 23h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user4.jpg"
+      },
+      "image": "/assets/post4.jpg",
+      "caption": "Hackathon hustle \ud83d\udca1",
+      "likes": 338,
+      "comments": [
+        {
+          "user": "code_master",
+          "comment": "This is awesome \ud83d\udd25"
+        },
+        {
+          "user": "photo_buff",
+          "comment": "Love the colors!"
+        }
+      ],
+      "timestamp": "2025-07-22T04:00:00Z"
+    },
+    {
+      "id": 5,
+      "user": {
+        "id": 101,
+        "username": "dev_girl",
+        "time" :"• 13h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user5.jpg"
+      },
+      "image": "/assets/post5.jpg",
+      "caption": "Hackathon hustle \ud83d\udca1",
+      "likes": 313,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! \ud83d\udcf8"
+        },
+        {
+          "user": "photo_buff",
+          "comment": "Love the colors!"
+        }
+      ],
+      "timestamp": "2025-07-22T22:00:00Z"
+    },
+    {
+      "id": 6,
+      "user": {
+        "id": 105,
+        "username": "nirma-new",
+        "time" :"• 3d •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user6.jpg"
+      },
+      "image": "/assets/post6.jpg",
+      "caption": "City lights never sleep \ud83c\udf06",
+      "likes": 107,
+      "comments": [
+        {
+          "user": "code_master",
+          "comment": "This is awesome \ud83d\udd25"
+        },
+        {
+          "user": "photo_buff",
+          "comment": "Love the colors!"
+        }
+      ],
+      "timestamp": "2025-07-23T20:00:00Z"
+    },
+    {
+      "id": 7,
+      "user": {
+        "id": 101,
+        "username": "pranav_yt",
+        "time" :"• 40m •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user7.jpg"
+      },
+      "image": "/assets/post7.jpg",
+      "caption": "Golden hour perfection \u2728",
+      "likes": 122,
+      "comments": [
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        },
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! \ud83d\udcf8"
+        }
+      ],
+      "timestamp": "2025-07-21T18:00:00Z"
+    },
+    {
+      "id": 8,
+      "user": {
+        "id": 105,
+        "username": "ammu-ss",
+        "time" :"• 22h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user8.jpg"
+      },
+      "image": "/assets/post8.jpg",
+      "caption": "Beautiful sunset \ud83c\udf04 #Nature",
+      "likes": 466,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! \ud83d\udcf8"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-07-22T10:00:00Z"
+    },
+    {
+      "id": 9,
+      "user": {
+        "id": 101,
+        "username": "navi-007",
+        "time" :"• 5h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user9.jpg"
+      },
+      "image": "/assets/post9.jpg",
+      "caption": "City lights never sleep \ud83c\udf06",
+      "likes": 430,
+      "comments": [
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        },
+        {
+          "user": "photo_buff",
+          "comment": "Love the colors!"
+        }
+      ],
+      "timestamp": "2025-07-22T15:00:00Z"
+    },
+    {
+      "id": 10,
+      "user": {
+        "id": 101,
+        "username": "flower_girl",
+        "time" :"• 10h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user10.jpg"
+      },
+      "image": "/assets/post10.jpg",
+      "caption": "Coffee and code \u2615\ud83d\udcbb",
+      "likes": 167,
+      "comments": [
+        {
+          "user": "sky_dreamer",
+          "comment": "Pure vibes \u2728"
+        },
+        {
+          "user": "code_master",
+          "comment": "This is awesome \ud83d\udd25"
+        }
+      ],
+      "timestamp": "2025-07-24T05:00:00Z"
+    },
+    {
+      "id": 11,
+      "user": {
+        "id": 104,
+        "username": "dev_s",
+        "time" :"• 3h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user11.jpg"
+      },
+      "image": "/assets/post11.jpg",
+      "caption": "Hackathon hustle \ud83d\udca1",
+      "likes": 311,
+      "comments": [
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        },
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! \ud83d\udcf8"
+        }
+      ],
+      "timestamp": "2025-07-24T13:00:00Z"
+    }
+   
+  ],
+  "profile" :{
+    "id" : 1,
+    "username" : "sara_dev",
+    "profile_pic" :"/assets/myprofile.jpg"
+  },
+  "suggestions": [
+     {
+      "id": 1,
+     "username": "wanderer_max",
+     "profile_pic": "/assets/user1.jpg"
+    },
+    {
+       "id": 2,
+        "username": "john_doe",
+        "profile_pic": "/assets/user5.jpg"
+    },
+    {
+      "id": 3,
+        "username": "sunset_hunter",
+        "profile_pic": "/assets/user3.jpg"
+    },
+    {
+      "id": 4,
+        "username": "wanderer_max",
+        "profile_pic": "/assets/user11.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": 1,
+      "user": {
+        "id": 103,
+        "username": "wanderer_max",
+        "time" :"• 2h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user1.jpg"
+      },
+      "image": "/assets/s1.jpeg"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "time" :"• 1d •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user2.jpg"
+      },
+      "image": "/assets/s2.jpeg"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 105,
+        "username": "sunset_hunter",
+        "time" :"• 1h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user3.jpg"
+      },
+      "image": "/assets/s3.jpeg"
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": 104,
+        "username": "don-co",
+        "time" :"• 23h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user4.jpg"
+      },
+      "image": "/assets/s4.jpeg"
+    },
+    {
+      "id": 5,
+      "user": {
+        "id": 101,
+        "username": "dev_girl",
+        "time" :"• 13h •",
+        "follow" : "Follow",
+        "profile_pic": "/assets/user5.jpg"
+      },
+      "image": "/assets/s5.jpeg"
+    }
+  ]
+}
